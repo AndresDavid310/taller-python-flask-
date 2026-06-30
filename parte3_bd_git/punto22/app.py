@@ -1,0 +1,19 @@
+from flask import Flask, render_template
+import sqlite3
+
+app = Flask(__name__)
+
+@app.route("/")
+def inicio():
+    conexion = sqlite3.connect("estudiantes.db")
+    cursor = conexion.cursor()
+
+    cursor.execute("SELECT * FROM estudiantes")
+    estudiantes = cursor.fetchall()
+
+    conexion.close()
+
+    return render_template("index.html", estudiantes=estudiantes)
+
+if __name__ == "__main__":
+    app.run(debug=True)

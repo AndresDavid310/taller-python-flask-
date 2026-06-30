@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Punto 22</title>
+</head>
+<body>
+
+    <h2>Lista de estudiantes</h2>
+
+    {% for estudiante in estudiantes %}
+        <p>{{ estudiante[1] }} - {{ estudiante[2] }} años</p>
+    {% endfor %}
+
+</body>
+</html>

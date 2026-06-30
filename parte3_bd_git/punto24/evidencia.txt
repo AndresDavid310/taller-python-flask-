@@ -1,0 +1,18 @@
+EVIDENCIA - PUNTO 24
+
+Tema: Git - Control de versiones básico
+
+Comandos ejecutados:
+
+git init
+
+git status
+
+git add .
+
+git commit -m "Primera version del proyecto Flask"
+
+git log --oneline
+
+Conclusión:
+Se creó correctamente un repositorio Git local y se registró el primer commit del proyecto.

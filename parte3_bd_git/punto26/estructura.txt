@@ -1,0 +1,17 @@
+proyecto_flask/
+│
+├── app.py
+├── requirements.txt
+├── .gitignore
+├── README.md
+│
+├── static/
+│   └── style.css
+│
+├── templates/
+│   ├── base.html
+│   ├── inicio.html
+│   └── formulario.html
+│
+└── database/
+    └── tienda.db

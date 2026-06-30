@@ -1,0 +1,19 @@
+EVIDENCIA - PUNTO 25
+
+Tema: GitHub - Repositorio remoto
+
+Comandos ejecutados:
+
+git remote add origin https://github.com/AndresDavid310/taller-python-flask.git
+
+git branch -M main
+
+git push -u origin main
+
+Resultado:
+
+El proyecto fue conectado correctamente con GitHub y quedó publicado en el repositorio remoto.
+
+Repositorio:
+
+https://github.com/AndresDavid310/taller-python-flask
